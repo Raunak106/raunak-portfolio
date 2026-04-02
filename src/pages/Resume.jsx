@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { data } from '../data';
 import './Resume.css';
 
-const tabs = ['Education', 'Skills', 'Projects', 'Certifications', 'Extracurricular'];
+const tabs = ['Education', 'Skills', 'Projects', 'Certificates', 'Extracurricular'];
 
 export default function Resume() {
     const [activeTab, setActiveTab] = useState('Education');
@@ -80,7 +80,7 @@ export default function Resume() {
                         </div>
                     )}
 
-                    {activeTab === 'Certifications' && (
+                    {activeTab === 'Certificates' && (
                         <div className="resume-certs">
                             {data.certifications.map((c, i) => (
                                 <div className="resume-cert-item" key={i}>

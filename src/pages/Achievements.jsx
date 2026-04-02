@@ -37,7 +37,7 @@ export default function Achievements() {
                     </div>
                     <div className="stat-box card">
                         <span className="stat-num gradient-text">4+</span>
-                        <span className="stat-label">Certifications</span>
+                        <span className="stat-label">Certificates</span>
                     </div>
                     <div className="stat-box card">
                         <span className="stat-num gradient-text">3+</span>
